@@ -1,0 +1,4 @@
+0
+SimpleGoal:learn,lear the sripture,50,False
+EternalGoal:institute,assist to the institute,200
+ChecklistGoal:temple,visit the temple,50,3,500,0

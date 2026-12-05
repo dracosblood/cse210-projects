@@ -1,9 +1,17 @@
+//Darwin J. Tovar.
+//Eternal Quest for BYU pathway.
+
+
+
 using System;
+
+
 
 class Program
 {
     static void Main(string[] args)
     {
-        Console.WriteLine("Hello World! This is the EternalQuest Project.");
+        GoalManager manager = new GoalManager();
+        manager.Start();
     }
 }
